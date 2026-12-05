@@ -1,48 +1,26 @@
-# .
+# Vue 3 MUI Dashboard · MRS 期刊审稿数据看板
 
-This template should help get you started developing with Vue 3 in Vite.
+基于 Vue 3、TypeScript、Tailwind CSS v4 与 `@mdpi-ui/design-system` 构建的期刊审稿与运营数据看板前端项目（MRS Data Intelligence）。
 
-## Recommended IDE Setup
+## 核心功能
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- **审稿进度看板（`/`，`src/views/DashboardView.vue`）**：支持按日（Daily）/ 周（Weekly）/ 月（Monthly）切换指标视图，内置 Chart.js 柱状图与趋势折线图，展示总投稿量（Total）、审稿中（In Review）、录用（Accepted）、拒稿（Rejected）等统计数据。
+- **MDPI UI 组件看板（`/journals`，`src/views/JournalsView.vue`）**：基于 `@mdpi-ui/design-system` 组件（`MBreadcrumb`、`MInput`、`MIconButton`、`MButton`、`MDatePicker`、`MCard`、`MTag` 等）实现的指标卡片、搜索过滤与日期选择器界面。
 
-## Recommended Browser Setup
+## 技术栈
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Vue 3.5 + TypeScript + Vite 7
+- Pinia + Vue Router
+- Chart.js 4 + Tailwind CSS v4 + `@mdpi-ui/design-system`
+- Node.js 22.x
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## 常用命令
 
 ```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
+pnpm install
+pnpm dev
+pnpm build
+pnpm type-check
+pnpm lint
+pnpm format
 ```
